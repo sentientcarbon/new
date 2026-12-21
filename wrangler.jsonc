@@ -35,7 +35,7 @@
 	],
 	"vars": {
 		"SITE_NAME": "Sentient Carbon",
-		"SITE_DESCRIPTION": "Sentient Carbon website.",
+		"SITE_DESCRIPTION": "Sentient Carbon's website, written to be read by people and by AI agents.",
 		"AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 		"ENRICHMENT_CACHE_TTL": "3600",
 		"CONTENT_SIGNAL": "ai-input=yes, search=yes, ai-train=no",

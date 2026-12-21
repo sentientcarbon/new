@@ -22,29 +22,53 @@ export const pages: Page[] = [
   {
     slug: "index",
     title: "Home",
-    description: "Welcome to Sentient Carbon.",
-    updated: "2026-11-20",
-    body: `Welcome to Sentient Carbon.
+    description: "Sentient Carbon's website, written to be read by people and by AI agents.",
+    updated: "2026-12-21",
+    body: `Sentient Carbon is getting ready to launch. This site is where we'll share our work
+as it takes shape: what we're building, why, and how it's going.
 
-This site is built to be readable by people and by AI agents. Every page you see here
-is also available as plain Markdown and as structured data. See
-[For AI agents](/agents) for the details.
+## What's here
 
-*Replace this text with your own introduction in \`src/content/pages.ts\`.*`,
+- **[About](/about)**: who we are and how to reach us.
+- **[For AI agents](/agents)**: this site in formats built for automated readers.
+
+## Written for people and for machines
+
+More and more people find things by asking an AI assistant rather than searching.
+So every page here is written once and published two ways: as the page you're reading,
+and as plain Markdown and structured data that assistants can read without guessing.
+
+We also say plainly how our content may be used. AI assistants and search engines are
+welcome to read and quote it. It may not be used to train AI models.`,
   },
   {
     slug: "about",
     title: "About",
-    description: "About Sentient Carbon.",
-    updated: "2026-11-20",
-    body: `*Replace this page with information about Sentient Carbon: who you are,
-what you do and how to get in touch.*`,
+    description: "Who Sentient Carbon is and how to get in touch.",
+    updated: "2026-12-21",
+    body: `Sentient Carbon is a small, independent company. We're putting our first projects
+together now, and we'll publish the details here when they're ready rather than
+before.
+
+## How we work
+
+- **In the open where we can.** Our code lives on
+  [GitHub](https://github.com/sentientcarbon), and this site's source is public.
+- **Plainly.** We'd rather say less and have it be true.
+- **Built to last.** Simple tools, written down, so the work outlives any one person
+  or platform.
+
+## Get in touch
+
+The best way to reach us right now is through
+[GitHub](https://github.com/sentientcarbon). A direct contact address will be added
+here at launch.`,
   },
   {
     slug: "agents",
     title: "For AI agents",
     description: "Machine-readable versions of this site and how to use them.",
-    updated: "2026-11-20",
+    updated: "2026-12-21",
     body: `Everything on this site is available in formats built for automated readers.
 
 | Resource | What it is |
