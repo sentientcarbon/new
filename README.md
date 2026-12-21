@@ -52,3 +52,9 @@ After editing `wrangler.jsonc`, run `npm run cf-typegen` to refresh `worker-conf
    - `AI_MODEL` and `ENRICHMENT_CACHE_TTL` (seconds) control summaries. Each page version is sent to the model at most once per TTL, but Workers AI usage is billed to your account.
 4. Replace the sample text in `src/content/pages.ts`, and the site name in `index.html`.
 5. Run `npm run deploy`.
+
+## Deploying from GitHub Actions
+
+`.github/workflows/deploy.yml` deploys on every push to `main`, or when run by hand from the Actions tab. It runs the type check and tests, finds or creates a KV namespace called `agent-visibility-cache` and fills in its ID, then runs `npm run deploy`. You don't need to edit the KV ID in `wrangler.jsonc` yourself.
+
+It needs a repository secret named `CLOUDFLARE_API_TOKEN` (Settings > Secrets and variables > Actions). Create the token at https://dash.cloudflare.com/profile/api-tokens from the **Edit Cloudflare Workers** template, and add **Account > Workers AI > Edit** and **Account > Workers KV Storage > Edit**. If the token can see more than one account, also add a `CLOUDFLARE_ACCOUNT_ID` secret. Until the token is set, the workflow does nothing and leaves a warning.
